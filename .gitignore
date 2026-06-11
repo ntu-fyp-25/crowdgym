@@ -1,0 +1,13 @@
+__pycache__/
+.vscode/
+.venv/
+_precomputed_navigations/
+_env_saves/
+_run_replays/
+
+*.pkl
+*.sqlite3
+
+rvo2_compile/
+dev_test/
+checkpoint_replays/

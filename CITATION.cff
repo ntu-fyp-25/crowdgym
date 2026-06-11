@@ -1,0 +1,37 @@
+cff-version: 1.0.0
+title: "CrowdGym: A crowd simulation framework for reinforcement learning/"
+message: "If you use this software, please cite it as below."
+type: software
+
+authors:
+  - "Goh Chen Wei"
+
+date-released: 2026
+
+keywords:
+  - pedestrian simulation
+  - evacuation modeling
+  - reinforcement learning
+  - crowd dynamics
+  - multi-agent systems
+
+license: MIT
+
+references:
+  - type: software
+    title: JuPedSim
+    authors:
+      - name: JuPedSim Development Team
+    url: https://www.jupedsim.org/
+
+  - type: software
+    title: PedPy
+    authors:
+      - name: PedPy Development Team
+    url: https://pedpy.readthedocs.io/
+
+  - type: software
+    title: PyTorch
+    authors:
+      - name: PyTorch Contributors
+    url: https://pytorch.org/

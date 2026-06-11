@@ -1,0 +1,29 @@
+[project]
+name = "crowd_gym"
+version = "1.0.0"
+description = "A framework for crowd simulations and reinforcement learning"
+authors = [{ name = "Chen Wei" }]
+readme = "README.md"
+requires-python = ">=3.12"
+
+dependencies = [
+"pedpy",
+"numpy",
+"pandas",
+"matplotlib",
+"pyglet",
+"Shapely",
+"rtree",
+"gymnasium",
+"triangle",
+"networkx",
+"scipy",
+"torch",
+"torchrl"
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,14 @@
+__pycache__/
+
+_precomputed_navigations/
+logs/
+
+*.pkl
+*.sqlite3
+
+*.egg-info/
+
+movement_model_checkpoints/
+movement_checkpoint_replays/
+
+.vscode/
